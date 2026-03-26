@@ -1,0 +1,23 @@
+body{
+    background-color: rgb(238, 233, 233);
+}
+
+.fees{
+    height: 400px;
+    width: 370px;
+    border: 2px solid rgba(222, 232, 235, 0.062);
+    border-radius: 3%;
+    margin: auto;
+    background-color: rgb(100, 226, 199);
+}
+.feeForm{
+    padding: 40px 0;
+  margin-bottom: 15px;
+   margin-left: 15px; 
+}
+.btn1 button{
+     background-color: rgb(190, 233, 231);
+     margin-top: 20px;
+     margin-left: 130px;
+     color: rgb(156, 124, 124);
+}
